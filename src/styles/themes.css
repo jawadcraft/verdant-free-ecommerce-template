@@ -1,0 +1,126 @@
+/* ============================================================
+   VERDANT colour themes
+   Direction: "Spruce & Citron" - warm bone paper, deep spruce,
+   a sharp citron accent and a dusty petal secondary.
+   Light is the default; dark is a designed mode, not an inversion.
+   ============================================================ */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f3f0e6;
+  --bg-elevated: #faf7ef;
+  --surface: #fffdf7;
+  --surface-muted: #e9e5d6;
+  --surface-strong: #ded9c7;
+
+  --ink: #18221b;
+  --ink-soft: #3b493e;
+  --muted: #58645a;
+  --faint: #87917f;
+
+  --line: #d9d4c2;
+  --line-strong: #beb8a3;
+
+  --forest: #16352a;
+  --forest-deep: #0b2419;
+  --botanical: #557a5c;
+  --sage: #a9b99b;
+  --sage-soft: #e3e9d5;
+  --beige: #d9cdbb;
+  --beige-soft: #efe7d6;
+  --clay: #a9563c;
+  --clay-strong: #8a4128;
+  --clay-soft: #f1dfd4;
+  --citron: #c9d96b;
+  --citron-soft: #eef3cb;
+  --petal: #b76e79;
+
+  --on-forest: #f6f3e7;
+  --on-ink: #f6f3e7;
+
+  --success: #3f6b4a;
+  --success-soft: #e1ebdc;
+  --danger: #96382e;
+  --danger-soft: #f4e0dc;
+  --warning: #7e611f;
+  --warning-soft: #f3e8cf;
+  --info: #3d5f75;
+  --info-soft: #e0eaf0;
+
+  --overlay: rgba(10, 20, 14, 0.55);
+  --image-bg: #e7e3d3;
+  --footer-bg: #12291f;
+  --footer-fg: #f4f1e6;
+  --footer-muted: rgba(244, 241, 230, 0.76);
+  --footer-line: rgba(244, 241, 230, 0.16);
+  --chart-1: #16352a;
+  --chart-2: #557a5c;
+  --chart-3: #a9b99b;
+  --chart-4: #c9d96b;
+  --chart-5: #a9563c;
+  --chart-grid: #e1ddcc;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b1410;
+  --bg-elevated: #101c15;
+  --surface: #14221a;
+  --surface-muted: #1b2c21;
+  --surface-strong: #233528;
+
+  --ink: #edefdf;
+  --ink-soft: #cbd2c2;
+  --muted: #a3b09f;
+  --faint: #7e8c7a;
+
+  --line: #2c3e31;
+  --line-strong: #3f5446;
+
+  --forest: #c9d96b;
+  --forest-deep: #dae88a;
+  --botanical: #9cb08f;
+  --sage: #6f8968;
+  --sage-soft: #2a3a2a;
+  --beige: #bda98a;
+  --beige-soft: #33352a;
+  --clay: #d08a6c;
+  --clay-strong: #b96f4e;
+  --clay-soft: #3a2921;
+  --citron: #c9d96b;
+  --citron-soft: #2a3320;
+  --petal: #d89aa3;
+
+  --on-forest: #101a10;
+  --on-ink: #0b1410;
+
+  --success: #8fbf95;
+  --success-soft: #223528;
+  --danger: #e09a8d;
+  --danger-soft: #3a2420;
+  --warning: #d6b36a;
+  --warning-soft: #332c1c;
+  --info: #9bc0d4;
+  --info-soft: #1f2d34;
+
+  --overlay: rgba(0, 0, 0, 0.7);
+  --image-bg: #16241b;
+  --footer-bg: #08100c;
+  --footer-fg: #edefdf;
+  --footer-muted: rgba(237, 239, 223, 0.72);
+  --footer-line: rgba(237, 239, 223, 0.14);
+  --chart-1: #c9d96b;
+  --chart-2: #9cb08f;
+  --chart-3: #d9cdbb;
+  --chart-4: #d08a6c;
+  --chart-5: #557a5c;
+  --chart-grid: #26382c;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 30px -18px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 30px 70px -40px rgba(0, 0, 0, 0.8);
+  --shadow-lift: 0 22px 44px -30px rgba(0, 0, 0, 0.7);
+}

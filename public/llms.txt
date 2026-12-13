@@ -1,0 +1,24 @@
+# VERDANT - Free React eCommerce Template
+
+VERDANT is a free, open-source React + TypeScript eCommerce website template for plant nurseries and botanical stores. It includes a premium storefront, customer account dashboard and an admin console. The live demo is deployed on GitHub Pages.
+
+## Main sections
+
+- [Shop](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/shop): plants, pots, tools and care products
+- [Collections](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/collections): curated edits such as low-maintenance and pet-friendly
+- [Plant Finder](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/plant-finder): filter plants by light, space, maintenance and pet safety
+- [Plant Care Guides](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/plant-care-guides): practical care articles
+- [Our Story](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/about): brand context and standards
+- [FAQ](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/faq): shopping, delivery and demo questions
+- [Source code](https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template): download, fork and customize
+
+## Developer
+
+Jawad Iftikhar - [website](https://www.jawadiftikhar.com) - [projects](https://www.jawadiftikhar.com/projects) - [contact](https://www.jawadiftikhar.com#contact) - hello@jawadiftikhar.com
+
+## Notes
+
+- Demo storefront: no payment is processed and no order is transmitted.
+- Admin console entry: `/admin` (simulated frontend authentication).
+- Product and care information is general guidance, not professional horticultural or veterinary advice.
+- Licensed under the MIT license.

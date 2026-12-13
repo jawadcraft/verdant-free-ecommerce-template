@@ -1,0 +1,57 @@
+{
+  "name": "verdant-free-ecommerce-template",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "VERDANT - a free, open-source React + TypeScript eCommerce website template for plant nurseries and botanical stores, with customer account and admin dashboards.",
+  "author": {
+    "name": "Jawad Iftikhar",
+    "url": "https://www.jawadiftikhar.com"
+  },
+  "license": "MIT",
+  "homepage": "https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template.git"
+  },
+  "keywords": [
+    "free ecommerce website",
+    "ecommerce template",
+    "react ecommerce",
+    "typescript",
+    "plant nursery",
+    "botanical store",
+    "open source",
+    "vite",
+    "zustand",
+    "github pages"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "sitemap": "node scripts/generate-sitemap.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.15",
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
