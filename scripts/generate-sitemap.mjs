@@ -5,7 +5,7 @@ import path from 'node:path';
  * Builds public/sitemap.xml from the catalog source files.
  * Run with: npm run sitemap
  */
-const SITE = 'https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template';
+const SITE = 'https://verdant.jawadiftikhar.com';
 const root = process.argv[2] ?? process.cwd();
 
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');

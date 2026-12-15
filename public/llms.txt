@@ -4,12 +4,12 @@ VERDANT is a free, open-source React + TypeScript eCommerce website template for
 
 ## Main sections
 
-- [Shop](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/shop): plants, pots, tools and care products
-- [Collections](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/collections): curated edits such as low-maintenance and pet-friendly
-- [Plant Finder](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/plant-finder): filter plants by light, space, maintenance and pet safety
-- [Plant Care Guides](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/plant-care-guides): practical care articles
-- [Our Story](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/about): brand context and standards
-- [FAQ](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/faq): shopping, delivery and demo questions
+- [Shop](https://verdant.jawadiftikhar.com/shop): plants, pots, tools and care products
+- [Collections](https://verdant.jawadiftikhar.com/collections): curated edits such as low-maintenance and pet-friendly
+- [Plant Finder](https://verdant.jawadiftikhar.com/plant-finder): filter plants by light, space, maintenance and pet safety
+- [Plant Care Guides](https://verdant.jawadiftikhar.com/plant-care-guides): practical care articles
+- [Our Story](https://verdant.jawadiftikhar.com/about): brand context and standards
+- [FAQ](https://verdant.jawadiftikhar.com/faq): shopping, delivery and demo questions
 - [Source code](https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template): download, fork and customize
 
 ## Developer

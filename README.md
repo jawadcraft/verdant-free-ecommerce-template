@@ -5,7 +5,7 @@
 **A premium, open-source eCommerce website template for plant nurseries and botanical stores.**  
 Built with React, TypeScript and vanilla CSS. Free to download, fork and customize.
 
-[Live Demo](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/) · [Source Code](https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template) · [Hire the Developer](https://www.jawadiftikhar.com#contact)
+[Live Demo](https://verdant.jawadiftikhar.com/) · [Source Code](https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template) · [Hire the Developer](https://www.jawadiftikhar.com#contact)
 
 ![GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f)
 ![License](https://img.shields.io/badge/license-MIT-blue)
@@ -14,7 +14,7 @@ Built with React, TypeScript and vanilla CSS. Free to download, fork and customi
 ![Vite](https://img.shields.io/badge/Vite-8-646cff)
 ![No Tailwind](https://img.shields.io/badge/styling-vanilla%20CSS-a9563c)
 
-[![VERDANT storefront](docs/screenshots/hero.jpg)](https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/)
+[![VERDANT storefront](docs/screenshots/hero.jpg)](https://verdant.jawadiftikhar.com/)
 
 </div>
 
@@ -34,9 +34,9 @@ VERDANT is a complete, production-shaped **free eCommerce website template** you
 
 | | |
 |---|---|
-| Storefront | <https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/> |
-| Admin console | <https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/admin> (demo passcode: `verdant`) |
-| Customer account | <https://jawadiftikhar-dev.github.io/verdant-free-ecommerce-template/account> |
+| Storefront | <https://verdant.jawadiftikhar.com/> |
+| Admin console | <https://verdant.jawadiftikhar.com/admin> (demo passcode: `verdant`) |
+| Customer account | <https://verdant.jawadiftikhar.com/account> |
 
 <div align="center">
   <img src="docs/screenshots/mega-menu.jpg" alt="Mega menu navigation" width="49%" />
@@ -115,7 +115,7 @@ This repository ships with `.github/workflows/deploy.yml`.
 3. Push to `main`. The workflow builds and deploys automatically.
 4. Your site appears at `https://<username>.github.io/<repository>/`.
 
-If you rename the repository, update `repoName` in `vite.config.ts`. The app uses `import.meta.env.BASE_URL` for routing and image paths, so project-page subpaths work out of the box. Deep links are handled by the generated `404.html` fallback.
+If you deploy to a GitHub Pages **project path** without a custom domain, set `VITE_BASE_PATH=/<repository>/` in the workflow environment. The app reads `import.meta.env.BASE_URL` for routing and image paths, so subpath deployments work out of the box. This demo is served from the root of `verdant.jawadiftikhar.com`, so no base path is needed. Deep links are handled by the generated `404.html` fallback.
 
 ## Customize it
 

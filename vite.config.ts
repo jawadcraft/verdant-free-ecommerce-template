@@ -1,11 +1,9 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// The repository name determines the GitHub Pages project path.
-const repoName = 'verdant-free-ecommerce-template'
-
-// https://vite.dev/config/
+// Deployed at the root of verdant.jawadiftikhar.com.
+// For a GitHub Pages project path without a custom domain, set VITE_BASE_PATH=/<repo>/.
 export default defineConfig({
   plugins: [react()],
-  base: process.env.GITHUB_ACTIONS ? `/${repoName}/` : '/',
+  base: process.env.VITE_BASE_PATH ?? '/',
 })
