@@ -5,7 +5,7 @@
 **A premium, open-source eCommerce website template for plant nurseries and botanical stores.**  
 Built with React, TypeScript and vanilla CSS. Free to download, fork and customize.
 
-[Live Demo](https://verdant.jawadiftikhar.com/) · [Source Code](https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template) · [Hire the Developer](https://www.jawadiftikhar.com#contact)
+[Live Demo](https://verdant.jawadiftikhar.com/) · [Source Code](https://github.com/jawadcraft/verdant-free-ecommerce-template) · [Hire the Developer](https://www.jawadiftikhar.com#contact)
 
 ![GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f)
 ![License](https://img.shields.io/badge/license-MIT-blue)
@@ -91,7 +91,7 @@ VERDANT is a complete, production-shaped **free eCommerce website template** you
 ## Quick start
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template.git
+git clone https://github.com/jawadcraft/verdant-free-ecommerce-template.git
 cd verdant-free-ecommerce-template
 npm install
 npm run dev

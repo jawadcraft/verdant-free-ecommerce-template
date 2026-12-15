@@ -10,7 +10,7 @@ VERDANT is a free, open-source React + TypeScript eCommerce website template for
 - [Plant Care Guides](https://verdant.jawadiftikhar.com/plant-care-guides): practical care articles
 - [Our Story](https://verdant.jawadiftikhar.com/about): brand context and standards
 - [FAQ](https://verdant.jawadiftikhar.com/faq): shopping, delivery and demo questions
-- [Source code](https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template): download, fork and customize
+- [Source code](https://github.com/jawadcraft/verdant-free-ecommerce-template): download, fork and customize
 
 ## Developer
 

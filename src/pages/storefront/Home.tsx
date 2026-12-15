@@ -32,7 +32,7 @@ const Home = () => {
       description: 'Open-source plant nursery and botanical homeware eCommerce template built with React and TypeScript.',
       address: { '@type': 'PostalAddress', addressLocality: 'Islamabad', addressCountry: 'PK' },
       currenciesAccepted: 'PKR',
-      sameAs: ['https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template'],
+      sameAs: ['https://github.com/jawadcraft/verdant-free-ecommerce-template'],
     },
   });
 

@@ -3,7 +3,7 @@
 export const site = {
   name: 'VERDANT',
   url: 'https://verdant.jawadiftikhar.com/',
-  repoUrl: 'https://github.com/jawadiftikhar-dev/verdant-free-ecommerce-template',
+  repoUrl: 'https://github.com/jawadcraft/verdant-free-ecommerce-template',
   developer: {
     name: 'Jawad Iftikhar',
     site: 'https://www.jawadiftikhar.com',
