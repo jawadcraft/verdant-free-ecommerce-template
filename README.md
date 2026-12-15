@@ -139,6 +139,7 @@ Business settings can also be changed at runtime in **Admin → Settings**.
 - JSON-LD for the website, the free template offer and per-page products, articles and store data
 - Semantic headings, breadcrumbs, descriptive URLs and alt text
 - `public/robots.txt`, `public/llms.txt` and a generated `public/sitemap.xml` (103 URLs)
+- Static HTML entries for every sitemap route, so GitHub Pages answers deep links with HTTP 200 instead of 404
 - Static metadata, canonical and structured data in `index.html` for crawlers that do not run JavaScript
 
 For best search visibility after deployment, add the live URL to [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters), and submit the sitemap.

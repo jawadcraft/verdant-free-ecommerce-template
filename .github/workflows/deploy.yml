@@ -33,8 +33,10 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Add SPA fallback
-        run: cp dist/index.html dist/404.html
+      - name: Add SPA fallback and static route entries
+        run: |
+          cp dist/index.html dist/404.html
+          node scripts/static-routes.mjs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
