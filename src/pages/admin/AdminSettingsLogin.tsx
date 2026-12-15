@@ -1,13 +1,12 @@
 import { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
-import { ArrowLeft, ExternalLink, Leaf, Lock, Save } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Lock, Save } from 'lucide-react';
 import { useAuthStore } from '../../stores/useAuthStore';
 import { useCatalogStore } from '../../stores/useCatalogStore';
 import { useSeo } from '../../hooks/useSeo';
 import { AdminPageHeader } from './AdminLayout';
 import { ConfirmDialog } from '../../components/ui/Modal';
 import { toast } from '../../stores/useToastStore';
-import { imageGeneration } from '../../config/imageGeneration';
 import { paymentMethods } from '../../config/payments';
 
 export const AdminSettings = () => {
@@ -98,10 +97,9 @@ export const AdminSettings = () => {
           <div className="stack gap-3">
             <div className="row between gap-3 wrap">
               <div>
-                <div className="small row gap-2"><Leaf size={15} /> Image generation · OpenRouter</div>
-                <div className="tiny muted">Model: {imageGeneration.modelId} · Key: server env {imageGeneration.apiKeyEnvVar}</div>
+                <div className="small row gap-2">Imagery</div>
+                <div className="tiny muted">Photography and artwork © 2026 Jawad Iftikhar. All rights reserved.</div>
               </div>
-              <span className="badge badge--warning">Server-side only</span>
             </div>
             <div className="row between gap-3 wrap">
               <div>

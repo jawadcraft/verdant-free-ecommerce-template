@@ -149,7 +149,7 @@ const content: Record<string, InfoContent> = {
       {
         heading: 'Shopping & plants',
         faq: [
-          { q: 'Are these real plants?', a: 'The catalog describes real species and products, but this is a frontend demo: no plants are actually shipped. Product imagery is AI-generated illustration, not a photograph of the exact specimen you would receive.' },
+          { q: 'Are these real plants?', a: 'The catalog describes real species and products, but this is a frontend demo: no plants are actually shipped. Product imagery is illustrative artwork, not a photograph of the exact specimen you would receive.' },
           { q: 'How do I know which plant suits my light?', a: 'Each product lists light, water and care level. Use the Plant Finder to narrow by your room conditions, and read the care guides for detail.' },
           { q: 'Is pet-safety information guaranteed?', a: 'No. We mark “listed pet-safe”, “toxic if chewed”, or “not verified”. Even listed-safe plants can cause stomach upset. Check with your vet.' },
           { q: 'Do plants come with pots?', a: 'Living plants ship in a nursery pot. Decorative pots are sold separately and can be added in the Pots & Planters department.' },

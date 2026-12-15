@@ -24,3 +24,11 @@ dist-ssr
 *.sw?
 
 .visual-qa/
+
+# --- standard ignores ---
+out/
+.next/
+.env
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo

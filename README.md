@@ -2,6 +2,9 @@
 
 # VERDANT - Free React eCommerce Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/verdant-free-ecommerce-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/verdant-free-ecommerce-template).
+
 **A premium, open-source eCommerce website template for plant nurseries and botanical stores.**  
 Built with React, TypeScript and vanilla CSS. Free to download, fork and customize.
 
@@ -128,7 +131,6 @@ If you deploy to a GitHub Pages **project path** without a custom domain, set `V
 | Type, spacing, radii, motion | `src/styles/variables.css` |
 | Products, categories, collections | `src/data/` |
 | Care guides | `src/data/guides/` |
-| Image generation model and service | `src/config/imageGeneration.ts`, `src/services/imageGeneration/` |
 
 Business settings can also be changed at runtime in **Admin → Settings**.
 
@@ -149,11 +151,11 @@ For best search visibility after deployment, add the live URL to [Google Search 
 ```text
 src/
   components/   common, home, layout, products, ui, admin, cart
-  config/       brand, site, payments, shipping, image generation
+  config/       brand, site, payments, shipping
   data/         products (50), categories, collections, guides (20), demo seeds
   hooks/        SEO, catalogue filters, UI utilities
   pages/        storefront, account, admin
-  services/     image generation client
+  services/     app service helpers
   stores/       Zustand cart, catalog, orders, reviews, auth, lists, theme...
   styles/       variables, themes, base, components, pages, account, admin
   types/        shared domain models
@@ -181,3 +183,11 @@ I build premium websites and full-stack products. If you want this template turn
 MIT © 2026 [Jawad Iftikhar](https://www.jawadiftikhar.com). Free to use, modify and distribute with attribution.
 
 Plant care content is general horticultural information, not professional diagnosis. Pet-safety notes are labelled as verified, toxic or unverified - always consult a veterinarian.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Verdant and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.
