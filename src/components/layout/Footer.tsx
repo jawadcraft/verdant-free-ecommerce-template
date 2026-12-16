@@ -71,6 +71,7 @@ export const Footer = () => {
             <Link to="/returns">Returns</Link>
             <span>Prices in PKR</span>
             <a href="https://www.jawadiftikhar.com" target="_blank" rel="noreferrer">Site by Jawad Iftikhar</a>
+                <a href="https://docs.jawadiftikhar.com/docs/verdant.html">Documentation</a>
           </div>
           <span className="footer-place">Islamabad, Pakistan · Asia/Karachi</span>
         </div>

@@ -4,6 +4,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/verdant-free-ecommerce-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/verdant-free-ecommerce-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/verdant.html](https://docs.jawadiftikhar.com/docs/verdant.html) - setup, customisation, deployment and connecting real data.
 
 **A premium, open-source eCommerce website template for plant nurseries and botanical stores.**  
 Built with React, TypeScript and vanilla CSS. Free to download, fork and customize.
