@@ -33,10 +33,10 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Add SPA fallback and static route entries
+      - name: Prerender public routes to real static HTML
         run: |
           cp dist/index.html dist/404.html
-          node scripts/static-routes.mjs
+          node scripts/prerender.mjs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
